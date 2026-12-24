@@ -2,9 +2,7 @@
 
 A two-player tic-tac-toe game with win and draw detection, a scoreboard and full keyboard support.
 
-**Live demo:** TODO add link
-
-<!-- TODO: add a screenshot, e.g. docs/screenshot.png -->
+**Live demo:** https://m-ali-raza.github.io/Tic-Tac-Toe.github.io/
 
 ## Features
 
@@ -24,7 +22,7 @@ HTML5, CSS3 (grid), vanilla JavaScript.
 ## Run it
 
 ```bash
-git clone TODO-your-repo-url
+git clone https://github.com/M-Ali-Raza/Tic-Tac-Toe.github.io
 cd tic-tac-toe
 # open index.html in a browser
 ```
